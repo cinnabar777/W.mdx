@@ -4,6 +4,8 @@ What is it? It is a WYSIWYG markdown editor using codemirror 6 for Android. It i
 
 The goal was to make a android WYSIWYG markdown editor and to expand markdown syntax to be more of a full word processor equivalent and to simplify it for average users so they find it more approachable.
 
+I wanted the editor to be highly customizable — nearly everything in The UI and the text typography can be customized in the settings, no CSS needed.
+
 The user interface is designed for mobile to maximize screen and not have a bunch of elements in the way.
 
 Unlike most that use a vault or store the notes in the app this one is designed to work with a file manager.
